@@ -1,5 +1,6 @@
 Welcome to the IPCalculator wiki!
 
 
-[New-NetworkSegment](New-NetworkSegment.md)
-[New-Network](New-Network.md)
+[New-NetworkSegment](New-NetworkSegment)
+
+[New-Network](New-Network)
